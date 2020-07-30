@@ -1,14 +1,5 @@
-[![Polaroid Banner](./demo/static/banner.png)](https://shetharp.github.io/gatsby-theme-polaroid/)
-
-Polaroid is a _photography-focused_ Gatsby theme for building portfolio websites. It supports an MDX blog with tags/categories, syntax-highlighted code blocks, Theme UI for dark mode, and Typescript.
-
-Designed & developed by [Arpit Sheth](https://arpitsheth.com/).
-
-### [📸 View Demo Site →](https://shetharp.github.io/gatsby-theme-polaroid/)
-
----
-
 ### [Readme](https://github.com/shetharp/gatsby-theme-polaroid/blob/master/README.md)
+- [📸 View Demo Site →](https://shetharp.github.io/gatsby-theme-polaroid/)
 - [Install the Polaroid Theme](https://github.com/shetharp/gatsby-theme-polaroid/blob/master/README.md#install-the-polaroid-theme)
 - [Start with the Polaroid Workspace](https://github.com/shetharp/gatsby-theme-polaroid/blob/master/README.md#start-with-the-polaroid-workspace)
 - [Features](https://github.com/shetharp/gatsby-theme-polaroid/blob/master/README.md#features)
