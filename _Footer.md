@@ -1,0 +1,1 @@
+[HOME](https://github.com/shetharp/gatsby-theme-polaroid/wiki) | [ADD CONTENT](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Add-Content) | [CUSTOMIZING AND SHADOWING](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customizing-and-Shadowing)
