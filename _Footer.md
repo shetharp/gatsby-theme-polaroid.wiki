@@ -1,1 +1,7 @@
-[HOME](https://github.com/shetharp/gatsby-theme-polaroid/wiki) | [ADD CONTENT](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Add-Content) | [CUSTOMIZING AND SHADOWING](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customizing-and-Shadowing)
+[Home](https://github.com/shetharp/gatsby-theme-polaroid/wiki)
+
+[Add Content](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Add-Content)
+
+[Customizing and Shadowing](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customizing-and-Shadowing)
+
+[📸 View Demo Site →](https://shetharp.github.io/gatsby-theme-polaroid/)
