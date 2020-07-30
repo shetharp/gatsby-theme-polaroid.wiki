@@ -16,79 +16,10 @@ If you are making significant customizations, you may want to consider forking o
 
 ### [Customize Theme Options](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customize-Theme-Options)
 
-## Customize the Logo
+### [Customize the Logo](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customize-the-Logo)
 
-Because Polaroid supports both light mode and dark mode, we recommend providing two versions of your logo that are suitable for light and dark mode.
+### [Customize the Header Links](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customize-the-Header-Links)
 
-1. Create a directory to shadow the theme assets: `/src/@shetharp/gatsby-theme-polaroid/assets/`
-2. Add your customized files for the following files:
-   - `logo-dark.svg` — Dark version of logo, suitable for light backgrounds. Used in the header by default.
-   - `logo-light.svg` — Light version of logo, suitable for Dark backgrounds. Used in the header by default.
-   - `logo-icon-dark.svg` — Dark version of logo icon, suitable for light backgrounds. Used in the footer by default.
-   - `logo-icon-light.svg` — Light version of logo icon, suitable for dark backgrounds. Used in the footer by default.
+### [Customize the Footer](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customize-the-Footer)
 
-## Customize the Header Links
-
-The header has links in two main components:
-
-1. **HeaderNav** — The top header bar that should contain just the most important links
-2. **HeaderMenu** — The toggle header menu that can contain as many links as you like!
-
-#### Customize the Header Nav Items
-
-1. Create a directory to shadow the theme data if it doesn't exist yet `/src/@shetharp/gatsby-theme-polaroid/data/`
-2. Create a file for `header-nav-items.ts`
-3. Provide a list of `headerNavItems`
-   - You can configure links to be internal (with a `slug` property) or external (with a `href` property)
-   - You can also specify if a link should be visible on mobile, tablet, or laptop
-   - I recommend keeping this list short (no more than 5 links)
-
-#### Customize the toggle Header Menu Items
-
-1. Create a directory to shadow the theme data if it doesn't exist yet `/src/@shetharp/gatsby-theme-polaroid/data/`
-2. Create a file for `header-menu-items.ts`
-3. Provide a list of `headerMenuItems`
-   - You can configure links to be internal (with a `slug` property) or external (with a `href` property)
-   - You can also specify if a link should be visible on mobile, tablet, or laptop. If a link is already visible in the **HeaderNavItems**, I like to hide it in the **HeaderMenuItems**.
-
-## Customize the Footer
-
-#### Customize the Footer Logo Link
-
-1. Create a directory to shadow the theme data if it doesn't exist yet `/src/@shetharp/gatsby-theme-polaroid/data/`
-2. Create a file for `footer-logo-link.ts`
-3. Export a default `string` constant that is the `slug` for the page you want the footer logo to link to
-
-#### Customize the Footer Body
-
-1. Create a directory to shadow the theme data if it doesn't exist yet `/src/@shetharp/gatsby-theme-polaroid/data/`
-2. Create a file for `footer-body.tsx`
-3. Export a default component that contains the content you want in your footer
-
-## Customize Theme UI
-
-If you want to customize the colors, fonts, or other theme styles, you will need to shadow Theme UI.
-
-1. Create a directory to shadow the theme object if it doesn't exist yet `/src/gatsby-plugin-theme-ui`
-2. Create a file for `index.ts`
-3. I recommend importing the `themePolaroid` theme object and `ThemePolaroid` type definition from `@shetharp/gatsby-theme-polaroid`, as well as `merged` from `theme-ui` to help merge your custom styles with the original.
-
-```ts
-import { merge } from "theme-ui";
-import { themePolaroid, ThemePolaroid } from "@shetharp/gatsby-theme-polaroid";
-
-/**
- * The theme overrides for this site.
- */
-export const themeSite = merge(themePolaroid, {
-  colors: {
-    primary: themePolaroid.colors.mango.base,
-  },
-  fontWeights: {
-    body: 300,
-    bold: 500,
-    heading: 500,
-  },
-});
-export default themeSite;
-```
+### [Customize Theme UI](https://github.com/shetharp/gatsby-theme-polaroid/wiki/Customize-Theme-UI)
