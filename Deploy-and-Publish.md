@@ -25,7 +25,7 @@ cd demo
 ```shell
 yarn deploy
 ```
-_⚠️ **Note:** You should **avoid** combining steps #1 and #2 by doing `yarn workspace demo deploy`, because there is currently a bug where Gatsbly does not correctly prefix the paths._
+_:warning: **Note:** You should **avoid** combining steps #1 and #2 by doing `yarn workspace demo deploy`, because there is currently a bug where Gatsbly does not correctly prefix the paths._
 
 3. Review the changes on GitHub pages (https://shetharp.github.io/gatsby-theme-polaroid/)
 
