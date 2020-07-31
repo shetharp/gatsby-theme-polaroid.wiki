@@ -7,6 +7,9 @@ _You can learn more about how I set it up from this [Gatsby Theme development gu
 ```shell
 yarn workspace demo build
 ```
+```shell
+yarn workspace demo serve
+```
 2. If everything is working, update the theme's version in the `/theme/package.json` file. This repo uses [semantic versioning](https://www.gatsbyjs.org/docs/themes/conventions/?ref=hackernoon.com#breaking-changes).
 3. Commit your latest changes (to the `master` branch)
 
