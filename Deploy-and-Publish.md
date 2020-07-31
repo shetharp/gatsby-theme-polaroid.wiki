@@ -16,13 +16,18 @@ yarn workspace demo serve
 # Deploy Demo Site to GitHub Pages
 Typically, the deploy script will deploy whatever is on the `master` branch for the demo site.
 
-1. Run the deploy command
+1. Change directory to the demo site
 ```shell
-yarn workspace demo deploy
+cd demo
 ```
 
-2. Review the changes on GitHub pages (https://shetharp.github.io/gatsby-theme-polaroid/)
-3. If all looks good, proceed to publishing the latest updates as an NPM package
+2. Run the deploy command
+```shell
+yarn deploy
+```
+_⚠️ **Note:** You should **avoid** combining steps #1 and #2 by doing `yarn workspace demo deploy`, because there is currently a bug where Gatsbly does not correctly prefix the paths._
+
+3. Review the changes on GitHub pages (https://shetharp.github.io/gatsby-theme-polaroid/)
 
 # Publish Theme as a Package to NPM
 1. Verify that you are logged into npm by running
